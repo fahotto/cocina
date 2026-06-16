@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "nombre": "Omelette de jamón y queso",
+    "ingredientes": [
+      "huevo",
+      "jamon",
+      "queso"
+    ],
+    "tiempo": 12,
+    "categoria": "almuerzo"
+  },
+  {
+    "id": 2,
+    "nombre": "Arroz con huevo y tomate",
+    "ingredientes": [
+      "arroz",
+      "huevo",
+      "tomate"
+    ],
+    "tiempo": 10,
+    "categoria": "almuerzo"
+  },
+  {
+    "id": 3,
+    "nombre": "Wrap de pollo",
+    "ingredientes": [
+      "tortilla",
+      "pollo",
+      "queso crema"
+    ],
+    "tiempo": 10,
+    "categoria": "cena"
+  },
+  {
+    "id": 4,
+    "nombre": "Tortilla de zapallito",
+    "ingredientes": [
+      "zapallito",
+      "huevo",
+      "queso rallado"
+    ],
+    "tiempo": 15,
+    "categoria": "almuerzo"
+  },
+  {
+    "id": 5,
+    "nombre": "Ensalada de lentejas",
+    "ingredientes": [
+      "lentejas",
+      "tomate",
+      "huevo"
+    ],
+    "tiempo": 10,
+    "categoria": "almuerzo"
+  }
+]
